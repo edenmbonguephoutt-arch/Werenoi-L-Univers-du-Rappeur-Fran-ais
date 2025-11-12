@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  text-align: center;
+  background-color: #000;
+  overflow-x: hidden;
+}
+
+/* Trident en arrière-plan */
+.background-trident {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/3a/Trident_symbol.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 60%;
+  opacity: 0.05;
+  z-index: -1;
+  filter: brightness(200%);
+}
+
+header {
+  padding: 20px 0;
+  background: rgba(10,10,20,0.9);
+  border-bottom: 2px solid gold;
+}
+
+header h1 {
+  margin: 0;
+  color: gold;
+  font-size: 2.5em;
+}
+
+nav a {
+  color: gold;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-shadow: 0 0 8px gold;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.photo {
+  width: 220px;
+  border-radius: 10px;
+  margin-top: 15px;
+  border: 3px solid gold;
+  box-shadow: 0 0 25px gold;
+}
+
+/* Albums */
+.album-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.album {
+  background: rgba(255,215,0,0.1);
+  border: 1px solid rgba(255,215,0,0.3);
+  border-radius: 12px;
+  padding: 10px;
+  width: 180px;
+  transition: transform 0.3s;
+}
+
+.album:hover {
+  transform: scale(1.05);
+}
+
+.album img {
+  width: 150px;
+  height: 150px;       /* carré uniforme */
+  object-fit: cover;   /* remplissage sans déformation */
+  border-radius: 8px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+button {
+  background: gold;
+  border: none;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffcc00;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #ccc;
+}
+/* Trident en arrière-plan */
+.background-trident {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: url('https://img.freepik.com/premium-vector/trident-gold-with-ornament-modern-logo_76097-121.jpg?w=826');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  opacity: 0.20;
+  z-index: -1;
+  filter: brightness(200%);
